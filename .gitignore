@@ -1,0 +1,18 @@
+# --- Dépendances Node.js ---
+node_modules/
+package-lock.json
+
+# --- Dossiers de sortie ---
+# Ne jamais versionner les certificats générés localement
+certs/
+mes-certificats-ssl/
+
+# --- Fichiers système macOS ---
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# --- Fichiers système Windows ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
